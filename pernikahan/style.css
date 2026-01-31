@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: #444;
+    background-color: #fcfaf7;
+    text-align: center;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=1000') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.title { font-family: 'Great Vibes', cursive; font-size: 4rem; margin: 0; }
+.subtitle { font-size: 1.2rem; letter-spacing: 3px; text-transform: uppercase; }
+
+section { padding: 50px 20px; }
+
+.form-container {
+    background: white;
+    max-width: 500px;
+    margin: -50px auto 50px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #d4af37;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 5px;
+}
